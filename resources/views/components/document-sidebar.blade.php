@@ -1,6 +1,9 @@
 @props(['documents', 'document'])
 
+
 <aside class="sidebar">
+    
+
     <form class="upload" action="{{ route('documents.store') }}" method="post" enctype="multipart/form-data">
         @csrf
         <label>

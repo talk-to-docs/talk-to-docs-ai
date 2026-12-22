@@ -203,11 +203,21 @@
             .sidebar, .main-column, .chat-pane, .chunks-pane { height: auto; min-height: 420px; }
             .doc-list, .messages, .chunk-list { max-height: 360px; }
         }
+
+        .logo {
+            /* width: 100%; */
+            height: 90px;
+            object-fit: contain;
+            margin-top: 10px;
+            display: block;
+
+            
+        }
     </style>
 </head>
 <body>
     <header class="topbar">
-        <strong>Talk To Docs</strong>
+    <img src="{{ asset('images/Talk to Docs Logo (4).png') }}" alt="Logo" class="logo">
         <span>Chat with your documents</span>
     </header>
 
